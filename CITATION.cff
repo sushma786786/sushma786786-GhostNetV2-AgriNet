@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: GhostNetV2-AgriNet
+message: If you use this software, please cite it.
+type: software
+authors:
+  - family-names: Jaiswal
+    given-names: Sushma
+  - family-names: Jaiswal
+    given-names: Tarun
+year: 2025
+license: MIT
+repository-code: "https://github.com/sushma_13/GhostNetV2-AgriNet"
